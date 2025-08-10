@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <head>
+        <link rel = "Stylesheet" href=Login.css type="text/css">
+        <script src="Login.js" defer></script>
+    </head>
+    <body>
+        <div class="details">
+        <h1 id="heading">Login Form</h1>
+        <div class="name">
+            <form action="Login.html"method="Get">
+                <input type="text" placeholder="Username" name="username" id="username" required>
+            </div>
+            <div class="name">
+                <input type="password" placeholder="Password" name="password" id="pass" required>
+            </div>
+            <div id="sp">
+                <input type="checkbox" onclick="show()"><span class="text">Show Password</span>
+            </div>
+            <div id="check-box">
+            <input type="checkbox"><span class="text">Remember me</span>
+            <a href="">Forgot password?</a>
+            </div>
+                <div id="login">
+                    <button type="submit" onclick="check()">Login</button>
+                </div>
+                <div id="note">
+                    <label class="text">Not a Member? </label>
+                    <a href="">Signup now</a>
+                </div>
+            </form>
+            </div>
+        </body>
+</html>
